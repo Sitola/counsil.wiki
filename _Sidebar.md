@@ -9,5 +9,5 @@ Table of Contents
  * [[Client installation| CoUnSiL_client_installation]]
   * [[First run| First_run]]
   * [[Configuration options| Configuration_options]]
- * [[Server installation| CoUnSiL_server_instalation_and_configuration]]
-* [[Authors_and_Publications]]
+ * [[Server installation| CoUnSiL_server_installation_and_configuration]]
+* [[Authors and Publications| Authors_and_Publications]]

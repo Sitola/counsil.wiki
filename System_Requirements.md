@@ -47,4 +47,4 @@ Tested PCs for clients
 
 -   HP Compaq Elite 8300 All-in-One (i3)
 -   Lenovo X1 Carbon
--   HP Compaq Elite 8300 CMT (i7-3770@3.40GHz, 16 GB RAM)
+-   HP Compaq Elite 8300 CMT (i7-3770 at 3.40GHz, 16 GB RAM)

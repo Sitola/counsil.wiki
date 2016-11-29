@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
-* [[Home]]
+* [[Homepage| Home]]
 * [[About CoUnSiL| About_CoUnSiL]]
 * [[Documentation]]
  * [[System requirements| System_Requirements]]

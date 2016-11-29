@@ -1,8 +1,3 @@
----
-title: System Requirements
-permalink: /System_Requirements/
----
-
 Network requirements
 --------------------
 

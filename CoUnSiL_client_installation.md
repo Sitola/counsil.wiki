@@ -1,8 +1,3 @@
----
-title: CoUnSiL client installation
-permalink: /CoUnSiL_client_installation/
----
-
 Windows Installation
 --------------------
 

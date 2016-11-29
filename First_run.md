@@ -1,8 +1,3 @@
----
-title: First run
-permalink: /First_run/
----
-
 ### 1. Landing screen
 
 [Soubor:Firstrun01.png](/Soubor:Firstrun01.png "wikilink")

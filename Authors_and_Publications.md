@@ -1,8 +1,3 @@
----
-title: Authors and Publications
-permalink: /Authors_and_Publications/
----
-
 Authors
 =======
 

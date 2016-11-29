@@ -1,8 +1,3 @@
----
-title: About CoUnSiL
-permalink: /About_CoUnSiL/
----
-
 Why CoUnSiL?
 ============
 

@@ -1,8 +1,3 @@
-
-Main elements of the User Interface
------------------------------------
-
--   Application menu
 -   Windows with video streams
 -   Special functions
 

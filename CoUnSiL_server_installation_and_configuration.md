@@ -1,8 +1,3 @@
----
-title: CoUnSiL server installation and configuration
-permalink: /CoUnSiL_server_installation_and_configuration/
----
-
 CoUnSiL Server:
 
 -   je komplementární část systému CoUnSil, která zpravidla běží na dedikovaném či virtuálním serveru, který má dostatečné výkonové kapacity a stabilní rychlé síťové připojení. Je tvořen dvěma částmi:

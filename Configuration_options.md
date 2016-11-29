@@ -1,8 +1,3 @@
----
-title: Configuration options
-permalink: /Configuration_options/
----
-
 Configuration Options
 ---------------------
 

@@ -1,8 +1,3 @@
----
-title: Documentation
-permalink: /Documentation/
----
-
 Documentation
 -------------
 

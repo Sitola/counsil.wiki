@@ -2,7 +2,7 @@ Table of Contents
 =================
 
 * [[Home]]
-* [[About_CoUnSiL]]
+* [[About CoUnSiL| About_CoUnSiL]]
 * [[Documentation]]
  * [[System requirements| System_Requirements]]
  * [[Application User Interface| Application_user_interface]]

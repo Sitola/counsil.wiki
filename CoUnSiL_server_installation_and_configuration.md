@@ -43,24 +43,26 @@ Pozn.: Má-li server běžet jako služba, doporučujeme startovací skript **st
 
 Konfigurační soubor je plain text dokument. Lze jej tedy editovat v libovolném textovém editoru. Konfigurace je zapsána ve formátu JSON. Výchozí [konfigurační súbor](https://github.com/Sitola/counsil/blob/master/counsilServer/roomConfiguration.json) má následující strukturu:
 
-` {
-`   "server name":"jmeno_serveru", 
-`   "web server port": 80,  
-`   "distributor path": "/home/sitola/counsil/ultragrid/bin/hd-rum-transcode", 
-`   "agc":"simple", 
-`   "comunication port":9701,
-`   "server ip":"147.251.36.2",
-`   "dummy compress":"libavcodec:codec=H.264:bitrate=1M",
-`   "dummy distributor compress": "",
-`   "rooms":[
-`       {
-`           "name":"example_room1"
-`       },       
-`       {
-`           "name":"example_room2"
-`       }
-`   ]
-` }
+
+
+`{`
+   `"server name":"jmeno_serveru", `
+   `"web server port": 80,  `
+   `"distributor path": "/home/sitola/counsil/ultragrid/bin/hd-rum-transcode", `
+   `"agc":"simple", `
+   `"comunication port":9701,`
+   `"server ip":"147.251.36.2",`
+   `"dummy compress":"libavcodec:codec=H.264:bitrate=1M",`
+   `"dummy distributor compress": "",`
+   `"rooms":[`
+       `{`
+           `"name":"example_room1"`
+       `},       `
+       `{`
+           `"name":"example_room2"`
+       `}`
+   `]`
+ `}`
 
 **Popis parametrů:**
 

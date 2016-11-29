@@ -8,7 +8,7 @@ Table of Contents
  * [[Application_user_interface]]
  * [[CoUnSiL_client_installation]]
   * [[First_run]]
- * CoUnSiL_server_instalation_and_configuration]]
- * Configuration_options.md
+ * [[CoUnSiL_server_instalation_and_configuration]]
+ * [[Configuration_options]]
 * [[Client installation]]
 * [[Authors_and_Publications]]

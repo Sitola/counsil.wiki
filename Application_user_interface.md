@@ -1,9 +1,3 @@
----
-title: Application user interface
-permalink: /Application_user_interface/
----
-
-__TOC__
 
 Main elements of the User Interface
 -----------------------------------
@@ -21,7 +15,8 @@ Depending on the user role, application menu contains three or four buttons:
 -   Save layout - stores currently displayed windows into new configuration file
 -   Exit - disconnects the client from the video conferencing session
 
-[Soubor:Menu.png](/Soubor:Menu.png "wikilink")
+[Soubory/Menu.png](/Soubory/Menu.png "wikilink")
+
 
 ### Windows with video streams
 

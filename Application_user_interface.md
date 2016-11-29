@@ -17,6 +17,7 @@ Depending on the user role, application menu contains three or four buttons:
 
 [./Soubory/Menu.png](./Soubory/Menu.png "wikilink")
 
+![Menu](https://github.com/Sitola/counsil/wiki/Soubory/Menu.png)
 
 ### Windows with video streams
 

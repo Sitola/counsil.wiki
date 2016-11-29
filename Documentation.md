@@ -1,14 +1,12 @@
 Documentation
 -------------
 
--   [[CoUnSiL client installation]]
--   [[First run]]
--   [[Application user interface]]
--   [[Configuration options]]
+-   [[CoUnSiL_client_installation|CoUnSiL client installation]]
+-   [[First_run|First run]]
+-   [[Application_user_interface|Application user interface]]
+-   [[Configuration_options|Configuration options]]
 
--   [[CoUnSiL server installation and configuration]]
-
-
+-   [[CoUnSiL_server_installation_and_configuration|CoUnSiL server installation and configuration]]
 
 Suggestions
 -----------
@@ -100,4 +98,3 @@ Download
 -   [Client for Windows](http://www.sitola.cz/counsil/CoUnSiL-1.5.exe)
 -   [Client for OS Linux](http://www.sitola.cz/counsil/CoUnSiL-1.5.zip)
 -   [Client for macOS](http://www.sitola.cz/counsil/CoUnSiL-1.5.dmg)
-

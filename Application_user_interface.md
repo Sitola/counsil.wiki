@@ -15,7 +15,7 @@ Depending on the user role, application menu contains three or four buttons:
 -   Save layout - stores currently displayed windows into new configuration file
 -   Exit - disconnects the client from the video conferencing session
 
-[Soubory/Menu.png](/Soubory/Menu.png "wikilink")
+[./Soubory/Menu.png](./Soubory/Menu.png "wikilink")
 
 
 ### Windows with video streams

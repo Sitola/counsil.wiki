@@ -1,12 +1,14 @@
 Documentation
 -------------
 
--   [CoUnSiL client installation]
--   [First run]
--   [Application user interface]
--   [Configuration options]
+-   [[CoUnSiL client installation]]
+-   [[First run]]
+-   [[Application user interface]]
+-   [[Configuration options]]
 
--   [CoUnSiL server installation and configuration](/CoUnSiL_server_installation_and_configuration "wikilink")
+-   [[CoUnSiL server installation and configuration]]
+
+
 
 Suggestions
 -----------

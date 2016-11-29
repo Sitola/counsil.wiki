@@ -1,6 +1,6 @@
 ### 1. Landing screen
 
-[Soubor:Firstrun01.png](/Soubor:Firstrun01.png "wikilink")
+![Soubor:Firstrun01.png](./Soubory/Firstrun01.png)
 
 On the landing screen, the user has to:
 
@@ -17,11 +17,11 @@ We recommend to check the system settings on the third tab of the Option menu. T
 
 Following screenshot demonstrates the situation when the paths are wrong. In this case, the client will not be able to connect to the server (we see the red warning notes).
 
-[Soubor:Configuration-options-3a.png](/Soubor:Configuration-options-3a.png "wikilink")
+![Soubor:Configuration-options-3a.png](./Soubory/Configuration-options-3a.png)
 
 Following screenshot demonstrates the correct configuration (all is green).
 
-[Soubor:Configuration-options-3b.png](/Soubor:Configuration-options-3b.png "wikilink")
+![Soubor:Configuration-options-3b.png](./Soubory/Configuration-options-3b.png)
 
 #### 2b. Input and output devices (optional)
 
@@ -37,7 +37,7 @@ Note: If there is nothing to chose in the audio input and output and only the te
 
 If the configuration options are set properly, let us proceed to the next screen. Here, the user chooses the videoconferencing server to which he/she will connect.
 
-[Soubor:Firstrun05-en.png](/Soubor:Firstrun05-en.png "wikilink")
+![Soubor:Firstrun05-en.png](./Soubory/Firstrun05-en.png)
 
 Note: If the server is not available, the message *Error, cannot connect to the server. Check the server availability.*.
 
@@ -49,6 +49,6 @@ User can also change the default layout configuration file (if there are two or 
 
 Now, user can enter the selected virtual room by clicking the **Start** button.
 
-[Soubor:Firstrun06.png](/Soubor:Firstrun06.png "wikilink")
+![Soubor:Firstrun06.png](./Soubory/Firstrun06.png)
 
 The client will connect to the videoconferencing room. In a few seconds, at least one camera window (self-view) should appear on the screen). If there are more participants in the videoconferencing room, even they will appear on the desktop in individual screens. The connection was successfull.

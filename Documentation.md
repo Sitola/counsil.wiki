@@ -1,10 +1,10 @@
 Documentation
 -------------
 
--   [[CoUnSiL_client_installation|CoUnSiL client installation]]
--   [[First_run|First run]]
--   [[Application_user_interface|Application user interface]]
--   [[Configuration_options|Configuration options]]
+-   [[CoUnSiL client installation| CoUnSiL_client_installation]]
+-   [[|First run|First_run]
+-   [[Application user interface|Application_user_interface]]
+-   [[Configuration options|Configuration_options]]
 
 -   [[CoUnSiL_server_installation_and_configuration|CoUnSiL server installation and configuration]]
 

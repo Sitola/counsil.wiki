@@ -64,12 +64,13 @@ Chceck out the configuration using [nmap](https://nmap.org/) or [portqry](https:
 
 -   **nmap** command:
 
-`nmap -p U:5004-5100,T:9701 `<IP address>
+`nmap -p U:5004-5100,T:9701 <IP address>`
 
 -   **portqry** pair of commands
 
-`portqry -e 9701 -n `<IP address>` // TCP`
-`portqry -r 5004:5100 -p UDP -n `<IP address>` // UDP`
+`portqry -e 9701 -n <IP address> // TCP`
+
+`portqry -r 5004:5100 -p UDP -n <IP address> // UDP`
 
 -   The tools should report ports as LISTENING/NOT LISTENING. If the state will be FILTERED, it is necessary to reconfigure the firewall settings.
 
@@ -77,7 +78,7 @@ Chceck out the configuration using [nmap](https://nmap.org/) or [portqry](https:
 
 Use ping tool to check whether the server is reachable. For example, testing server runs on the address: 147.251.36.2.
 
-`ping `<IP address>
+`ping <IP address>`
 
 ##### Step 3. Network bandwidth
 
@@ -89,7 +90,7 @@ The network bandwidth can be tested using [iperf](https://iperf.fr/) tool.
 
 -   client-side iperf command
 
-`iperf -c `<IP address of the server>
+`iperf -c <IP address of the server>`
 
 Download
 --------

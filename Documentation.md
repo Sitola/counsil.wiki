@@ -1,12 +1,10 @@
 Documentation
 -------------
 
--   [CoUnSiL client installation](/CoUnSiL_client_installation "wikilink")
--   [First run](/First_run "wikilink")
--   [Application user interface](/Application_user_interface "wikilink")
--   [Configuration options](/Configuration_options "wikilink")
-
-<!-- -->
+-   [CoUnSiL client installation]
+-   [First run]
+-   [Application user interface]
+-   [Configuration options]
 
 -   [CoUnSiL server installation and configuration](/CoUnSiL_server_installation_and_configuration "wikilink")
 
@@ -101,6 +99,3 @@ Download
 -   [Client for OS Linux](http://www.sitola.cz/counsil/CoUnSiL-1.5.zip)
 -   [Client for macOS](http://www.sitola.cz/counsil/CoUnSiL-1.5.dmg)
 
-### Repository
-
-Development repository is at [GitHubu](https://github.com/Sitola/counsil)

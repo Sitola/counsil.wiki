@@ -1,9 +1,3 @@
----
-title: Application user interface
-permalink: /Application_user_interface/
----
-
-__TOC__
 
 Main elements of the User Interface
 -----------------------------------

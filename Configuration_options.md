@@ -14,7 +14,7 @@ The configuration options are divided into three tabs:
 -   **Raise hand color** - color of the frame that signalizes the student touched the raise hand button. Default color is red.
 -   **Give the floor color** - same as above for the situation when the student has given the word by the teacher or the interpreter. Default color is cyan.
 
-![Firstrun02](./Soubory/Firstrun02.png)
+![firstrun02](./Soubory/firstrun02.png)
 
 ### Audio and Video settings
 
@@ -33,13 +33,13 @@ The configuration options are divided into three tabs:
     -   **Test camera** button - dry-run of the UltraGrid with the selected parameters for camera device. If everything works, the window with the self-view is displayed.
 -   **Presentation** - section for configuration of frame grabber device. The options are identical with the parameters for camera settings. This section is available only when the user role "teacher" is selected beforehand and requires frame grabber device.
 
-![Configuration-options-2b](./Soubory/Configuration-options-2b.png)
+![configuration-options-2b](./Soubory/configuration-options-2b.png)
 
 ### System options
 
 System options tab contains the advanced parameters for client configuration. Without broader knowledge of the options we do not recommed users to alternate the settings.
 
-![Configuration-options-3b](./Soubory/Configuration-options-3b.png)
+![configuration-options-3b](./Soubory/configuration-options-3b.png)
 
 -   **Client IP address** - IP address of the client, if not set automatically, you can find it in the Network settings of your operating system.
 -   **Server** - configuration options for videoconferencing servers, here, you can add, modify or remove videoconferencing servers available for clients.

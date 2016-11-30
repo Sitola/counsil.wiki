@@ -18,39 +18,39 @@ Pre-installation step
 
 **Installer startup phase.**
 
-[Soubor:win1.png](/Soubor:win1.png "wikilink")
+![win1](./Soubory/win1.png)
 
-[Soubor:win2.png](/Soubor:win2.png "wikilink")
+![win2](./Soubory/win2.png)
 
 **Introduction screen of the installer**
 
-[Soubor:win03.png](/Soubor:win03.png "wikilink")
+![win03](./Soubory/win03.png)
 
 **License agreement** (required)
 
-[Soubor:win04.png](/Soubor:win04.png "wikilink")
+![win04](./Soubory/win04.png)
 
 **Path to the CoUnSiL installation folder**
 
-[Soubor:win05.png](/Soubor:win05.png "wikilink")
+![win05](./Soubory/win05.png)
 
 **Start menu group creation** (optional)
 
-[Soubor:win06.png](/Soubor:win06.png "wikilink")
+![win06](./Soubory/win06.png)
 
 **Shortcut creation on the desktop** (optional)
 
-[Soubor:win07.png](/Soubor:win07.png "wikilink")
+![win07](./Soubory/win07.png)
 
 **Installation process**
 
-[Soubor:win08.png](/Soubor:win08.png "wikilink")
+![win08](./Soubory/win08.png)
 
 **Final information**
 
-[Soubor:win09.png](/Soubor:win09.png "wikilink")
+![win09](./Soubory/win09.png)
 
-[Soubor:win10.png](/Soubor:win10.png "wikilink")
+![win10](./Soubory/win10.png)
 
 ### Post-installation - additional configuration of MS Windows
 
@@ -69,11 +69,11 @@ Installation on macOS
 
 ### Installation using the installer
 
-[Soubor:macos00.png](/Soubor:macos00.png "wikilink")
+![macos00](./Soubory/macos00.png)
 
 **Move the CoUnSiL icon to the Applications folder**
 
-[Soubor:macos01.png](/Soubor:macos01.png "wikilink")
+![macos01](./Soubory/macos01.png)
 
 Installation on Linux OS
 ------------------------

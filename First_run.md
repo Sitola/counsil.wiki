@@ -1,6 +1,6 @@
 ### 1. Landing screen
 
-![Soubor:Firstrun01.png](./Soubory/Firstrun01.png)
+![Firstrun01](./Soubory/Firstrun01.png)
 
 On the landing screen, the user has to:
 
@@ -9,7 +9,7 @@ On the landing screen, the user has to:
 
 ### 2. Settings
 
-We recommend checking the default settings. For further details, please, refer to [Configuration options](/Configuration_options "wikilink") page. Following subsections 2a. - 2b. point out the most important parameters.
+We recommend checking the default settings. For further details, please, refer to [[Configuration options|Configuration_options]] page. Following subsections 2a. - 2b. point out the most important parameters.
 
 #### 2a. System settings (optional)
 
@@ -17,11 +17,11 @@ We recommend to check the system settings on the third tab of the Option menu. T
 
 Following screenshot demonstrates the situation when the paths are wrong. In this case, the client will not be able to connect to the server (we see the red warning notes).
 
-![Soubor:Configuration-options-3a.png](./Soubory/Configuration-options-3a.png)
+![Configuration-options-3a](./Soubory/Configuration-options-3a.png)
 
 Following screenshot demonstrates the correct configuration (all is green).
 
-![Soubor:Configuration-options-3b.png](./Soubory/Configuration-options-3b.png)
+![Configuration-options-3b](./Soubory/Configuration-options-3b.png)
 
 #### 2b. Input and output devices (optional)
 
@@ -37,7 +37,7 @@ Note: If there is nothing to chose in the audio input and output and only the te
 
 If the configuration options are set properly, let us proceed to the next screen. Here, the user chooses the videoconferencing server to which he/she will connect.
 
-![Soubor:Firstrun05-en.png](./Soubory/Firstrun05-en.png)
+![Firstrun05-en](./Soubory/Firstrun05-en.png)
 
 Note: If the server is not available, the message *Error, cannot connect to the server. Check the server availability.*.
 
@@ -49,6 +49,6 @@ User can also change the default layout configuration file (if there are two or 
 
 Now, user can enter the selected virtual room by clicking the **Start** button.
 
-![Soubor:Firstrun06.png](./Soubory/Firstrun06.png)
+![Firstrun06](./Soubory/Firstrun06.png)
 
 The client will connect to the videoconferencing room. In a few seconds, at least one camera window (self-view) should appear on the screen). If there are more participants in the videoconferencing room, even they will appear on the desktop in individual screens. The connection was successfull.

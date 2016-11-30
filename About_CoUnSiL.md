@@ -1,7 +1,7 @@
 Why CoUnSiL?
 ============
 
-[Masaryk university](http://muni.cz) (MU) registers about 100 users of sign language (students, academics, others). It is the biggest group of users with special needs in the academic sector in the Czech Republic. They use Czech sign language primarly. Around 80 of them are students in various study programs at different faculties of the university.
+[Masaryk University](http://muni.cz) (MU) registers about 100 users of sign language (students, academics, others). It is the biggest group of users with special needs in the academic sector in the Czech Republic. They use Czech sign language primarly. Around 80 of them are students in various study programs at different faculties of the university.
 
 Integration of hearing impaired users to the standard lectures is troublesome. The most common one is a translation of the speech by the translator who is physically present at the lecture. The main issue is very limited number of qualified translators, especially in the specialized courses. The translators have to arrive from other universities or institutions around the Czech Republic which increase overall costs. One of the possible ways to improve the process is the utilization of some videoconferencing environment.
 

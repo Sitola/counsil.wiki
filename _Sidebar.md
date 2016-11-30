@@ -12,4 +12,4 @@ Table of Contents
  * [[Server installation| CoUnSiL_server_installation_and_configuration]]
 * [[Authors and Publications| Authors_and_Publications]]
 
-[[Testovací-stránka-s-mezerami-v-názvu]]
+[[Testovací stránka|Testovací-stránka-s-mezerami-v-názvu]]

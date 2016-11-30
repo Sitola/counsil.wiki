@@ -92,9 +92,4 @@ The network bandwidth can be tested using [iperf](https://iperf.fr/) tool.
 
 `iperf -c <IP address of the server>`
 
-Download
---------
 
--   [Client for Windows](http://www.sitola.cz/counsil/CoUnSiL-1.5.exe)
--   [Client for OS Linux](http://www.sitola.cz/counsil/CoUnSiL-1.5.zip)
--   [Client for macOS](http://www.sitola.cz/counsil/CoUnSiL-1.5.dmg)

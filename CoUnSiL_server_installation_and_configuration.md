@@ -13,7 +13,7 @@ Postup instalace
 
 ### Základní požadavky na server
 
--   Minimální HW konfigurace serveru je uvedena na stránce [Požadavky_na_systém](/Požadavky_na_systém "wikilink")
+-   Minimální HW konfigurace serveru je uvedena na stránce [[Požadavky_na_systém|Požadavky_na_systém]]
 -   Veřejná IP adresa síťového rozhraní
 -   Linuxový operační systém, doporučená distribuce [Ubuntu OS](https://ubuntu.com)
 

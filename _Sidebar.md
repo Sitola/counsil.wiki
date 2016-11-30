@@ -10,6 +10,6 @@ Table of Contents
   * [[First run| First_run]]
   * [[Configuration options| Configuration_options]]
  * [[Server installation| CoUnSiL_server_installation_and_configuration]]
-* [[Authors and Publications| Authors_and_Publications]]
+* [[Authors and Publications| Authors-and-Publications]]
 
 [[Testovací stránka|Testovací-stránka-s-mezerami-v-názvu]]

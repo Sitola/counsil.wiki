@@ -6,7 +6,7 @@ Table of Contents
 * [[Documentation]]
  * [[System requirements| System_Requirements]]
  * [[Application User Interface| Application_user_interface]]
- * [[Client installation| CoUnSiL client installation]]
+ * [[Client installation| CoUnSiL-client-installation]]
   * [[First run| First_run]]
   * [[Configuration options| Configuration_options]]
  * [[Server installation| CoUnSiL_server_installation_and_configuration]]

@@ -15,13 +15,9 @@ Laboratory of Advanced Network Technologies
 -   Mgr. Jaromír Kala
 -   Bc. Milan Seman
 
-<!-- -->
-
 -   Bc. Desana Daxnerová (FR CESNET project, developer)
 -   Bc. Pavel Kajaba (FR CESNET project, developer)
 -   Bc. Matej Minárik (FR CESNET project, developer)
-
-<!-- -->
 
 -   RNDr. Pavel Troubil, Ph.D. ([public profile](https://www.muni.cz/fi/people/139885))
 -   RNDr. Vít Rusňák, Ph.D. ([public profile](https://www.muni.cz/fi/people/139885))
@@ -49,15 +45,11 @@ Journal and Conference Papers
 
 -   Vít Rusňák, Pavel Troubil, Eva Hladká, Desana Daxnerová, Pavel Kajaba, Matej Minárik, Svatoslav Ondra a Tomáš Sklenák. CoUnSiL: A Videoconferencing Environment for Interpretation of Sign Language. In 15th International Conference on Information Technology Based Higher Education and Training (ITHET'16). To appear. 2016.
 
-<!-- -->
-
 -   Christoph Damm, Desana Daxnerová, Eva Hladká, Pavel Kajaba, Jaromír Kala, Matej Minárik, Peter Novák, Svatoslav Ondra, Vít Rusňák, Tomáš Sklenák, Pavel Troubil. CoUnSiL: Collaborative Universe for Remote Interpreting of Sign Language in Higher Education. 15th International Conference on Computers Helping People with Special Needs (ICCHP'16). To appear. 2016.
 
 Presentations and Invited Talks
 -------------------------------
 
 -   RUSŇÁK V., CoUnSiL: Videoconferencing Environment for Remote Interpreting of Sign Language in Higher Education. Conference Sign Languages in Tertiary Education and Scholarly Publications in Sign Languages. Centre for Students with Special Needs MU. 16. 6. 2016 [Detail in IS MU](https://is.muni.cz/publication/1348893/cs?lang=en)
-
-<!-- -->
 
 -   HLADKÁ E., Collaborative technologies for teaching hearing-impaired students. Informatics colloquium, Faculty of Informatics MU. 21. 4. 2015. [Talk Annotation](https://www.fi.muni.cz/research/colloquium/2015-sa.xhtml#hladka)

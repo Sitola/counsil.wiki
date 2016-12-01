@@ -56,5 +56,13 @@ System options tab contains the advanced parameters for client configuration. Wi
 Advanced configuration for CoUnSiL client
 -----------------------------------------
 
+## Run client with the restricted role to student only
+
+## Run client with alternative configuration file
+
 Configuration files
 -------------------
+
+## Client configuration file
+
+## Layout configuration file

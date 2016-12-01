@@ -10,7 +10,7 @@ History
 
 [Support Centre for Students with Special Needs](http://teiresias.muni.cz) (Teiresiás) has been an office of the Rectorate at Masaryk University since the year 2000. The Centre's primary task is to provide maximum accessibility to all accredited degree programmes at the University for the visually impaired, the deaf and hearing impaired, people with limited or restricted mobility and people with other types of disabilities. Distance learning is naturaly one of the topics of interest of the centre. After the evaluation of common videoconferencing tools the requirements for specialized system for sign language interpretation were defined.
 
-[Teiresiás centre](http://teiresias.muni.cz) collaborates with the [Laboratory of Advanced Network Technologies](http://www.sitola.cz/) (Sitola) [Fakulty informatiky](http://www.fi.muni.cz) (FI) MU on development of such a type of environment since 2013. The environment is based on open-source tools UltraGrid and CoUniverse, developed by CESNET association in cooperation with the Sitola laboratory.
+[Teiresiás centre](http://teiresias.muni.cz) collaborates with the [Laboratory of Advanced Network Technologies](http://www.sitola.cz/) (Sitola) [Faculty of Informatics](http://www.fi.muni.cz) (FI MU) on development of such a type of environment since 2013. The environment is based on open-source tools UltraGrid and CoUniverse, developed by CESNET association in cooperation with the Sitola laboratory.
 
 CoUnSiL features
 ================

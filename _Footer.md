@@ -1,1 +1,1 @@
-Contact us: <counsil@fi.muni.cz>
+Contact us via e-mail <counsil@fi.muni.cz>.

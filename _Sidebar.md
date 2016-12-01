@@ -2,12 +2,12 @@ Table of Contents
 =================
 
 * [[Homepage| Home]]
-* [[About_CoUnSiL]]
+* [[About CoUnSiL]]
 * [[Documentation]]
  * [[System requirements]]
- * [[Application User Interface| Application_user_interface]]
+ * [[Application User Interface]]
  * [[Client installation| CoUnSiL-client-installation]]
-  * [[First run| First_run]]
-  * [[Configuration options| Configuration_options]]
+  * [[First run| First-run]]
+  * [[Configuration options]]
  * [[Server installation| CoUnSiL-server-installation-and-configuration]]
-* [[Authors and Publications| Authors-and-Publications]]
+* [[Authors and Publications]]

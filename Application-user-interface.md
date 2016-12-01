@@ -31,7 +31,7 @@ Depending on the user role, application menu contains three or four buttons:
    -   Only the teacher or the interpreter can give the floor to students.
     -   The floor is given by clicking into the student's window
     -   Giving the floor is independent on the fact whether the student used raise the hand button or not
-    -   Up to one student can be privileged with this function. While it happens, the window is enlarged according to the settings (see [[Configuration options|Configuration_options]]) and the window is framed with cyan color.
+    -   Up to one student can be privileged with this function. While it happens, the window is enlarged according to the settings (see [[Configuration options]]) and the window is framed with cyan color.
 
 #### Store the window layout
 

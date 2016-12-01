@@ -16,7 +16,7 @@ The structure of the configuration file is rather simple. There is a list of ava
             "x" : "0",
             "y" : "0"
         }
- }
+     }
 
 ## Layout definition
 

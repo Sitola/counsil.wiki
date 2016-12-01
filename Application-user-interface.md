@@ -3,7 +3,7 @@
 
 ### Application menu
 
-Depending on the user role, application menu contains three or four buttons:
+Depending on the user role, application menu contains three or four buttons (from left to right):
 
 -   Raise the hand (students only)
 -   Refresh - re-position windows to locations defined in the configuration file for layouts

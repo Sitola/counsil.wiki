@@ -1,22 +1,22 @@
 Documentation
 -------------
 
--   [[CoUnSiL client installation| CoUnSiL client installation]]
--   [[First run| First_run]]
--   [[Application user interface| Application_user_interface]]
--   [[Configuration options| Configuration_options]]
--   [[CoUnSiL server installation and configuration| CoUnSiL_server_installation_and_configuration]]
+-   [[CoUnSiL client installation]]
+-   [[First run]]
+-   [[Application user interface]]
+-   [[Configuration options]]
+-   [[CoUnSiL server installation and configuration]]
 
 Suggestions
 -----------
 
 ### Tips & Tricks for the physical environment
 
-We strongly recommend to focus on the physical environment.
+We strongly recommend focusing on the physical environment.
 
--   **Ambient light in room**: framerate of web cameras is influenced by the light conditions in the environment. When the light intensity is low, webcameras lower the framerate. We recommend to turn on the lights. In the case of spotlights, be sure that they do not point directly to the camera.
+-   **Ambient light in room**: frame rate of web cameras is influenced by the light conditions in the environment. When the light intensity is low, web cameras lower the frame rate. We recommend to turn on the lights. In the case of spotlights, be sure that they do not point directly to the camera.
 -   **Sunlight and window orientation**: likewise the previous case, we recommend to avoid direct sunlight to the camera. We also recommend using window shading.
--   **Plain background behind the interpreter**: to ensure better readability of the sign language we recommend to put a plain background (e.g., projection screen or white wall0 behind the interpreter.
+-   **Plain background behind the interpreter**: to ensure better readability of the sign language we recommend to put a plain background (e.g., projection screen or white wall) behind the interpreter.
 -   **Desktop background**: likewise the previous case, we recommend to set the plain background in windows desktop. It is also recommended to minimize desktop icons.
 -   **External noise elimination**: when using speakerphones, be aware of reducing the noise coming from the external sources (noise from the street, corridors etc.). Speakerphones cannot focus on a single speaker, they capture the sound typically in 360 degrees. This can lead to reduced understanding of the recorded teachers speak.
 

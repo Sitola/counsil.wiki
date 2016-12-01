@@ -11,7 +11,7 @@ Pre-installation step
 1.  We prepared the GUI installer for Windows. It is available [here](http://www.sitola.cz/counsil/CoUnSiL-1.5.exe).
 2.  Run the installer, it will guide you through the installaciton process (see below)
 3.  The installer installs CoUnSiL client to requested folder (default folder is C:/Program Files/counsil). The installation includes also UltraGrid and tools for testing network connections PortQry and iperf.
-4.  Follow the guide at [[First run|First_run]].
+4.  Follow the guide at [[First run]].
 5.  CoUnSiL client will ask for an exception for application *C:/ultragrid/uv.exe* on the first run. Confirmation of this exception requires administrators privileges.
 
 *Note: The language of the installer changes according to your systems' default language. Although the following screenshots are in the Czech language, the screens are identical in all language mutations (Czech, Slovak, English).*

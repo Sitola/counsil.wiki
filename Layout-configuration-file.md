@@ -23,10 +23,10 @@ The structure of the configuration file is rather simple. There is a list of ava
 Layout definition has three parts:
 * **conditions**: list of conditions that has to be met in order to layout be applied
 * **windows**: window positions according to their type/role:
-** _presentation_ - computer screen
-** _interpreter_ - window of an interpreter
-** _teacher_ - window of a teacher
-** _student_ - student windows
+ * _presentation_ - computer screen
+ * _interpreter_ - window of an interpreter
+ * _teacher_ - window of a teacher
+ * _student_ - student windows
 * **menu**: position of the menu for given layout
 
 Sample layout definition:
@@ -65,12 +65,12 @@ Sample layout definition:
 There are three basic conditions in the list:
 * presentation presence - either `{"role":"presentation", "count":"1"}` when there is the presentation source present or `{"role":"presentation", "count":"0"}`when there is none
 * number of connected students that influence the layout and placement of the windows. For instance, if there is a lower number of students, we can increase window sizes and vice versa.
-** Example 1: `{"role":"student", "less":"5"}` is valid whenever the number of connected students is less than 5
-** Example 2: `{"role":"student", "more":"4"}` is valid whenever the number of connected students is 5 or more
+ * Example 1: `{"role":"student", "less":"5"}` is valid whenever the number of connected students is less than 5
+ * Example 2: `{"role":"student", "more":"4"}` is valid whenever the number of connected students is 5 or more
 * for which role is the layout applicable. Possible options are:
-** `{"my role":"student"}`
-** `{"my role":"teacher"}`
-** `{"my role":"interpreter"}`
+ * `{"my role":"student"}`
+ * `{"my role":"teacher"}`
+ * `{"my role":"interpreter"}`
 
 Conditions are enclosed in curly brackets (`{` and `}`) and separated by commas (,).
 

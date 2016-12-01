@@ -81,4 +81,4 @@ Installation on Linux OS
 1.  Download the ZIP archive, available [here](http://www.sitola.cz/counsil/CoUnSiL-1.5.zip).
 2.  Unzip its content to the desired folder.
 3.  Install the UltraGrid. Use the guide for your Linux distribution available at the [UltraGrid webpage](http://www.ultragrid.cz/installation-and-running/).
-4.  Proceed to the [[First run|First_run]]
+4.  Proceed to the [[First run]]

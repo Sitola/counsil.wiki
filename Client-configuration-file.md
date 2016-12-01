@@ -31,6 +31,7 @@ Client configuration file is located in the `configs/` directory. It is a plain 
         "presentation":false,
 
 - **Producer settings** are parameters for the camera device
+
         "producer settings":"avfoundation:device=0:mode=4:framerate=25",
 
 - **Consumer settings** are parameters for the display device. It can be `gl` or `sdl`
@@ -54,6 +55,7 @@ Client configuration file is located in the `configs/` directory. It is a plain 
         "layout path":"configs/layout",
 
 - Path to the packet reflector. 
+
         "distributor path":"/Users/Your/Path/To/Ultragrid/bin/hd-rum-transcode",
 
 - List of available servers displayed in the graphical user interface. Each server is defined by its **name**, **ip address** and communication **port**. The name can be arbitrary text.
@@ -67,4 +69,5 @@ Client configuration file is located in the `configs/` directory. It is a plain 
         ],
 
 - Parameter that defines the enlargement of the student's window when the student is given the word. The default value is 30 (pixels).
+
         "talking resizing":30

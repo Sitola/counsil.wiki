@@ -36,3 +36,5 @@ Depending on the user role, application menu contains three or four buttons (fro
 #### Store the window layout
 
 -   Users can store the window layout using the **Save layout** button in the application menu.
+
+![Cheat sheet](Soubory/counsil-cheat-sheet-en.png)

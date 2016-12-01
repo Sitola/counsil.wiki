@@ -88,7 +88,8 @@ Definition of the windows placement includes four parameters, all in pixels:
 * '''width''' - window width,
 * '''height''' - window height.
 
-Example
-        {"x": "1424", "y": "805", "width": "400", "height": "275"}
+Example:
+
+`{"x": "1424", "y": "805", "width": "400", "height": "275"}`
 
 For roles _teacher_, _interpreter_ and _presentation_ there must be up to one definition. For role _student_, it is possible to specify multiple definitions.

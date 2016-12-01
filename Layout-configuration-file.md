@@ -1,6 +1,6 @@
 Configuration file, that includes window layout is stored in the directory `configs/layouts/`. The installation package contains example configuration file with multiple layout definitions for all user roles.
 
-The structure of the configuration file is rather simple. There is a list of available layout definitions and default position of the application menu. This is defined by '''x''' and '''y''' parameters. Values are in pixels. Positionx=0, y=0 is in the top-left corner of the screen. The structure of the file is following:
+The structure of the configuration file is rather simple. There is a list of available layout definitions and default position of the application menu. This is defined by '''x''' and '''y''' parameters. Values are in pixels. Position [x=0, y=0] is in the top-left corner of the screen. The structure of the file is following:
 
      {  
         "layouts" : [

@@ -64,6 +64,21 @@ Configuration files
 Advanced configuration for CoUnSiL client
 -----------------------------------------
 
-### Run client with the restricted role to student only
-
 ### Run client with alternative configuration file
+
+When the application is run without any parameter it looks up the configuration file placed in the `configs/` directory. If the CoUnSiL client is installed to the `Program Files` or other system directory with restricted permissions, users might be unable to change configuration settings. In this case, we recommend to put the configuration file to an alternative location (e.g., to the user's home directory). In this case, it is necessary to add the path to the configuration file on startup of the CoUnSiL client as in the example below:
+
+`CoUnSiL.exe C:\Path\to\the\configuration\file\clientConfig.json`
+
+### Run client with the restricted role to Student only
+
+If the client is installed on the computers for students (e.g., in classrooms) it might be a good option to restrict available user roles just to _Student_. 
+
+You can do this by inserting special parameter to the client configuration file:
+
+  "student only": true,
+
+It is the only option that cannot be set in the graphical user interface (obviously) and need to be put into the configuration file manually.
+
+
+
